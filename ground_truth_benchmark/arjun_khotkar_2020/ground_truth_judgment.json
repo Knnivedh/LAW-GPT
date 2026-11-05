@@ -1,0 +1,18 @@
+{
+  "author": "Justice Rohinton Fali Nariman",
+  "concurring": [
+    "Justice S. Ravindra Bhat (separate concurring opinion)",
+    "Justice V. Ramasubramanian"
+  ],
+  "operative_verdict": "APPEAL DISMISSED; High Court judgment setting aside election UPHELD.",
+  "ratio_decidendi": [
+    "1. Shafhi Mohammad (2018) 2 SCC 801 is expressly OVERRULED. The certificate under Section 65B(4) is mandatory whenever secondary electronic records are produced.",
+    "2. Clarified Anvar P.V. (2014) 10 SCC 473: The certificate need NOT be produced contemporaneously with the filing of the petition or charge-sheet. It can be produced at any stage of the trial prior to the closing of evidence.",
+    "3. The Court is not powerless when a third party/custodian refuses to provide the certificate: The trial judge can and must exercise powers under Section 165 Evidence Act and Order XVI CPC to summon the custodian and compel the production of the certificate.",
+    "4. On facts, since the respondent made all bona fide efforts to obtain the certificate and the High Court had summoned the Election Commission officer who testified to the authenticity of the VCDs, the electronic evidence was legally admissible."
+  ],
+  "distinguished_or_overruled_precedents": {
+    "Shafhi Mohammad v. State of H.P.": "OVERRULED - Held contrary to the 3-judge bench in Anvar P.V.",
+    "Tomaso Bruno v. State of U.P.": "DECLARED PER INCURIAM - Failed to notice Section 65B Evidence Act"
+  }
+}

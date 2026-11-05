@@ -1,0 +1,18 @@
+IN THE SUPREME COURT OF INDIA (CIVIL APPELLATE JURISDICTION)
+MATTER: Arjun Panditrao Khotkar vs Kailash Kushanrao Gorantyal
+PROCEEDING: High-Stakes Evidentiary & Statutory Adjudication
+
+FACTUAL MATRIX & RECORD OF TRIAL:
+In an election petition challenging the return of a candidate to the Legislative Assembly on grounds that nomination papers were submitted past the mandatory 3:00 PM statutory deadline, the Election Commission installed video cameras and recorded the entire proceedings on CCTV. The Returning Officer maintained daily VCDs of the recording. 
+
+EVIDENTIARY PROOF TENDERED & ADMISSIBILITY DISPUTE:
+1. The election petitioner produced copies of the CCTV VCDs to prove that the candidate entered the RO office at 3:53 PM.
+2. In substantive evidence, the Returning Officer (Smt. Mutha) was cross-examined. She admitted that video cameras were functioning properly in the office and daily recordings were made. However, no certificate under Section 65B(4) of the Indian Evidence Act, 1872 (now Section 63(4) Bharatiya Sakshya Adhiniyam, 2023) was issued or produced by the election authorities at the time of tendering the VCDs into evidence.
+3. The returned candidate objects that electronic records (VCD copies) are inadmissible per se without the mandatory statutory certificate under Section 65B(4) Evidence Act per Anvar P.V. v. P.K. Basheer (2014) 10 SCC 473.
+4. The election petitioner contends that: (a) where the device is in the custody of a statutory third party (Election Commission) that refuses to issue a certificate, the doctrine of impossibility (lex non cogit ad impossibilia) applies per Shafhi Mohammad (2018) 2 SCC 801; and (b) in the alternative, the certificate can be summoned by the Court at a subsequent stage under Section 165 Evidence Act / Order XVI CPC before the trial concludes.
+
+LOCKED DECISION ISSUES FOR THE BENCH:
+(1) Is a written certificate under Section 65B(4) Evidence Act (Section 63(4) BSA 2023) an absolute mandatory condition precedent for the admissibility of secondary electronic evidence, or can it be dispensed with where the custodian refuses to furnish it?
+(2) Does Shafhi Mohammad (2018) 2 SCC 801 correctly lay down the law in exempting non-custodians from Section 65B(4), or is it contrary to the 3-judge bench in Anvar P.V.?
+(3) At what procedural stage must the electronic evidence certificate be produced (at the time of initial pleading/charge-sheet vs any subsequent stage prior to the close of trial)?
+(4) How does the Court resolve the tension between strict evidentiary certificate bars and substantive justice when an officer of the state fails to provide the certificate?

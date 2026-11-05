@@ -1,0 +1,27 @@
+{
+  "appellant_senior_counsel": {
+    "counsel": "Senior Counsel for Appellant (Arjun Panditrao Khotkar)",
+    "key_propositions": [
+      "Section 65B(4) is an absolute, non-negotiable mandatory condition precedent for the admissibility of any electronic record.",
+      "Per 3-judge bench in Anvar P.V. v. P.K. Basheer (2014) 10 SCC 473, oral evidence or testimony of a witness cannot substitute for a written certificate.",
+      "Since no Section 65B certificate was produced by the Election Commission at the time of tendering the VCDs, the video footage is inadmissible in toto and the election cannot be voided."
+    ],
+    "precedents_relied": [
+      "Anvar P.V. v. P.K. Basheer (2014) 10 SCC 473",
+      "Tukaram S. Dighole v. Manikrao Shivaji Kokate (2010) 4 SCC 329"
+    ]
+  },
+  "respondent_senior_counsel": {
+    "counsel": "Senior Counsel for Respondent (Kailash Kushanrao Gorantyal)",
+    "key_propositions": [
+      "The certificate requirement in Section 65B is a rule of procedure, not an insurmountable barrier to substantive justice (lex non cogit ad impossibilia).",
+      "Where a party does not have lawful control over the computer/recording device (held by a hostile or reluctant third party like the Election Commission) and despite genuine requests the certificate is refused, secondary evidence is admissible under Shafhi Mohammad (2018) 2 SCC 801.",
+      "Alternatively, Section 65B does not specify that the certificate must be produced contemporaneously with the evidence; it can be summoned by the trial judge at any subsequent stage before judgment."
+    ],
+    "precedents_relied": [
+      "Shafhi Mohammad v. State of H.P. (2018) 2 SCC 801",
+      "Kundan Singh v. State 2015 SCC OnLine Del 13647",
+      "State (NCT of Delhi) v. Navjot Sandhu (2005) 11 SCC 600"
+    ]
+  }
+}
