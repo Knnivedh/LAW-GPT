@@ -12,7 +12,7 @@ numpy>=1.24.0
 duckduckgo-search>=8.0.0  # For web search functionality
 
 # NEW: Enhanced retrieval dependencies
-torch>=2.0.0  # For sentence transformers and cross-encoder
+torch>=2.16.0  # For sentence transformers and cross-encoder
 transformers>=4.30.0  # Hugging Face models
 
 # NEW: Cross-encoder for re-ranking (improves retrieval relevance)
